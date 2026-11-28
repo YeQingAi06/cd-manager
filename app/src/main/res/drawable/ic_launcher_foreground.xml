@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group>
+        <!-- 存单主体：折角单据 -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M30,30 L62,30 L74,42 L74,78 L30,78 Z" />
+        <path
+            android:fillColor="#D6E4F0"
+            android:pathData="M62,30 L62,42 L74,42 Z" />
+        <!-- 记录行 -->
+        <path
+            android:fillColor="#1E5F94"
+            android:pathData="M36,50 h26 v4 h-26 Z M36,58 h26 v4 h-26 Z M36,66 h16 v4 h-16 Z" />
+        <!-- 时钟徽章 -->
+        <path
+            android:fillColor="#F39C12"
+            android:pathData="M66,58 m-14,0 a14,14 0 1,1 28,0 a14,14 0 1,1 -28,0 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M66,50 v9 h6 v3 h-9 v-12 Z" />
+    </group>
+</vector>
